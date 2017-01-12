@@ -1,1 +1,1 @@
-Ajout de la classe Grille.
+La classe Grille.
